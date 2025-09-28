@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: MyToDoListApp
+
+  data:
+    mongodb:
+      uri: mongodb+srv://MyToDoDB:Tws3ob2znTa1MIuQ@cluster0.ph0umr8.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
+      database: MyToDoList
